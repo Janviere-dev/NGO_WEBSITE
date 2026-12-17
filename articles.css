@@ -303,7 +303,7 @@
 .article-hero__details {
     max-width: 780px;
     margin-top: 27px;
-    color: rgba(255, 253, 249, 0.76);
+    color: rgba(63, 61, 61, 0.76);
     font-size: 0.97rem;
     line-height: 1.6;
 }
@@ -881,7 +881,7 @@
 }
 
 .article-page .blog-story__body {
-    max-width: 1020px;
+    max-width: 1050px;
 }
 
 .blog-story__body .article-intro {
